@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "userpave",
+        "uuid": 1343320,
+        "checksum": "1v2uz"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
