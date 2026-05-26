@@ -1,0 +1,8 @@
+body { background: #53b944; margin: 0; font-family: sans-serif; }
+.storefront-container { padding: 19px; display: flex; }
+.block-metrics-0 { color: #7d5959; font-size: 16px; margin-bottom: 5px; }
+.block-payment-1 { color: #c3188c; font-size: 18px; margin-bottom: 5px; }
+.block-shipping-2 { color: #65c13c; font-size: 14px; margin-bottom: 5px; }
+.block-session-3 { color: #df9e60; font-size: 14px; margin-bottom: 5px; }
+.block-config-4 { color: #aa39e5; font-size: 21px; margin-bottom: 5px; }
+.block-helper-5 { color: #eeb22a; font-size: 16px; margin-bottom: 5px; }
